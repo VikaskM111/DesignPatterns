@@ -1,0 +1,18 @@
+1. What is the Builder Design Pattern?
+Builder is a creational design pattern used to construct complex objects step by step.
+It is particularly useful when an object has multiple fields, and not all fields are mandatory.
+
+Let's understand the problem first.
+ Imagine the class has 15–20 fields.
+
+We start facing a few problems:
+1. Constructor becomes too large.
+2. We need to remember the order of parameters and provide all th values.
+3. Some fields might be optional.
+
+
+
+
+*********How Builder Pattern solves it
+Instead of passing all the values through a constructor, we create an intermediate Builder object.
+We use that Builder object to configure the Employee step by step.
